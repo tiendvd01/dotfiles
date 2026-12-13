@@ -1,311 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "herdr": {
-      "source": "ogulcancelik/herdr",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/ogulcancelik/herdr.git",
-      "skillPath": "skills/herdr/SKILL.md",
-      "skillFolderHash": "2be0d86d481d1bb29c62e11ef37b78d27d01b478",
-      "installedAt": "2026-09-22T14:59:07.695Z",
-      "updatedAt": "2026-10-15T15:46:09.294Z"
-    },
-    "teach": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/teach/SKILL.md",
-      "skillFolderHash": "3fd617b610e59acbb99644de1ef37e394ff53cd1",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-10-27T16:09:27.930Z",
-      "updatedAt": "2026-10-28T09:44:02.124Z"
-    },
-    "grill-me": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/grill-me/SKILL.md",
-      "skillFolderHash": "3df14e2d3a89459bf300614be9247e3ce74798f8",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-10-27T16:09:37.139Z",
-      "updatedAt": "2026-10-27T16:09:37.139Z"
-    },
-    "herdr-core": {
-      "source": "herdrdev/herdr-core",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/herdrdev/herdr-core.git",
-      "skillPath": "skills/herdr-core/SKILL.md",
-      "skillFolderHash": "9691960a86a372aaa06eae674f93192b8e54cfad",
-      "installedAt": "2026-11-07T00:27:24.387Z",
-      "updatedAt": "2026-11-07T00:27:24.387Z"
-    },
-    "delivery-backlog": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "fe7a446dd54eaa63a0bfeedb8c7a1a2d9dee001e7aebfb0ea9cd4bfa499a2b6a",
-      "installedAt": "2026-11-07T03:15:19.655Z",
-      "updatedAt": "2026-11-07T03:15:19.655Z"
-    },
-    "delivery-board": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "e6923d1bc9f1fcf99284549740ed41dca1244e08047e6ef8e2eadc0b9b2a34e8",
-      "installedAt": "2026-11-07T03:15:19.657Z",
-      "updatedAt": "2026-11-07T03:15:19.657Z"
-    },
-    "delivery-dev": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "040ef4762cc9e8e07d705787f109d83354f25af47df7376cf7459a56d886eb09",
-      "installedAt": "2026-11-07T03:15:19.657Z",
-      "updatedAt": "2026-11-07T03:15:19.657Z"
-    },
-    "delivery-dev-classify": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "ad03fa654388f7c23c2c3d71d9550ed03a5f56d6be10478299839361f9aa94d4",
-      "installedAt": "2026-11-07T03:15:19.658Z",
-      "updatedAt": "2026-11-07T03:15:19.658Z"
-    },
-    "delivery-dev-commit": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "fa0ce3fda756711faabb61063c0ab4cefda583fff3f5933fb687780645ac78f1",
-      "installedAt": "2026-11-07T03:15:19.658Z",
-      "updatedAt": "2026-11-07T03:15:19.658Z"
-    },
-    "delivery-dev-context": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "56ea590ee04cc0c8cc8b117fb0c6f81e73ea814ffaafb7d43829b0a88f6c9481",
-      "installedAt": "2026-11-07T03:15:19.659Z",
-      "updatedAt": "2026-11-07T03:15:19.659Z"
-    },
-    "delivery-dev-followup": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "1ce7914059192e91f7612669d90a970965f34fdba561cfc3dd2b46ac8a49c0f0",
-      "installedAt": "2026-11-07T03:15:19.659Z",
-      "updatedAt": "2026-11-07T03:15:19.659Z"
-    },
-    "delivery-dev-implement": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "25ee1c26ca4e401c571727cc8bf30a9199b11ce5fc2f009ecbf5283b20bc728a",
-      "installedAt": "2026-11-07T03:15:19.659Z",
-      "updatedAt": "2026-11-07T03:15:19.659Z"
-    },
-    "delivery-dev-intake": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "59dc574bea9c370553176884961301928695fbfc59927c85c6aab4a6f7a3435d",
-      "installedAt": "2026-11-07T03:15:19.660Z",
-      "updatedAt": "2026-11-07T03:15:19.660Z"
-    },
-    "delivery-dev-investigate": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "48ada1ab45de55acded8627ed30962b96156e7c812fa8ed0d72a6c8ad522afff",
-      "installedAt": "2026-11-07T03:15:19.660Z",
-      "updatedAt": "2026-11-07T03:15:19.660Z"
-    },
-    "delivery-dev-learn": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "cc3f5387f3ee655f6c5d695d7b125a451b2baa85fa3ddcc7c5ab3318205e455a",
-      "installedAt": "2026-11-07T03:15:19.661Z",
-      "updatedAt": "2026-11-07T03:15:19.661Z"
-    },
-    "delivery-dev-open-pr": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "935e6162fe54ba8f515c92497de335677f2186fa097863b5e255cd95d28c2e5a",
-      "installedAt": "2026-11-07T03:15:19.661Z",
-      "updatedAt": "2026-11-07T03:15:19.661Z"
-    },
-    "delivery-dev-operate": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "4b93de37fb4a3f515fc2c62a97c17e826425ba78284a2aef28e97e2217210cc4",
-      "installedAt": "2026-11-07T03:15:19.661Z",
-      "updatedAt": "2026-11-07T03:15:19.661Z"
-    },
-    "delivery-dev-plan": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "7c8f292995569695cf1f338a00b3bfe8f916c87f538ca3822840228ad9272572",
-      "installedAt": "2026-11-07T03:15:19.662Z",
-      "updatedAt": "2026-11-07T03:15:19.662Z"
-    },
-    "delivery-dev-pr": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "f86e7108f19e16dc70c9c68b58a2a284e0f59d2b0bc7e60f8cdb0d85e08fa9b4",
-      "installedAt": "2026-11-07T03:15:19.662Z",
-      "updatedAt": "2026-11-07T03:15:19.662Z"
-    },
-    "delivery-dev-review": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "dd26e66eb9756dbbde72f35fee758f53b02b3eaeb27d03dd7c0bfad63801523d",
-      "installedAt": "2026-11-07T03:15:19.663Z",
-      "updatedAt": "2026-11-07T03:15:19.663Z"
-    },
-    "delivery-dev-solution": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "c3d2e36ed2b361478a249f30ffaf3b332562b32b5c0a7c201a742e4acd14d370",
-      "installedAt": "2026-11-07T03:15:19.664Z",
-      "updatedAt": "2026-11-07T03:15:19.664Z"
-    },
-    "delivery-dev-test": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "2d135a822f058bddf1a74cc64d91468787ae3f06b4334b4871784563085bfb13",
-      "installedAt": "2026-11-07T03:15:19.664Z",
-      "updatedAt": "2026-11-07T03:15:19.664Z"
-    },
-    "delivery-dev-understand": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "cf371e3d9e650e3a57571c3fbfbba3047e668397495345ce490969aadc5a23d7",
-      "installedAt": "2026-11-07T03:15:19.664Z",
-      "updatedAt": "2026-11-07T03:15:19.664Z"
-    },
-    "delivery-dev-verify": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "c6c74a966c36288160e14be907eac9787ceea7dcac61728fe8b7686c49581cde",
-      "installedAt": "2026-11-07T03:15:19.665Z",
-      "updatedAt": "2026-11-07T03:15:19.665Z"
-    },
-    "delivery-pr-review": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "cb327d3ba470d96aaa5c2ebee6d00492a127f1095ba1458a239af8a32c0f0ddb",
-      "installedAt": "2026-11-07T03:15:19.665Z",
-      "updatedAt": "2026-11-07T03:15:19.665Z"
-    },
-    "delivery-report": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "9dae7c5c57e4efa6b657d939d85c8246cf03e1c8df889192172c9cb43df96ea3",
-      "installedAt": "2026-11-07T03:15:19.666Z",
-      "updatedAt": "2026-11-07T03:15:19.666Z"
-    },
-    "delivery-runbook": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "669b17400384366586c09216604eb16d1e6e8baad87a95ea47598d2ab954f97f",
-      "installedAt": "2026-11-07T03:15:19.666Z",
-      "updatedAt": "2026-11-07T03:15:19.666Z"
-    },
-    "delivery-scope-review": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "96845b58c6e4dd8a169d9e6eb158cb38c6619071a77257ef1292989a5950ceec",
-      "installedAt": "2026-11-07T03:15:19.667Z",
-      "updatedAt": "2026-11-07T03:15:19.667Z"
-    },
-    "delivery-solution-review": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "a369364a0222530fb3dd22c56a82157583df76c11902fecb8696b6bc5935adb5",
-      "installedAt": "2026-11-07T03:15:19.667Z",
-      "updatedAt": "2026-11-07T03:15:19.667Z"
-    },
-    "delivery-spec-sync": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "df2be149232067288ce4847b1d14492ad75e4730c9f877fb3def299123dc7d5e",
-      "installedAt": "2026-11-07T03:15:19.668Z",
-      "updatedAt": "2026-11-07T03:15:19.668Z"
-    },
-    "delivery-start": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "3f9635018fc46d067e88294b6c79874af65b02803cb1e810e80ebfada33b266a",
-      "installedAt": "2026-11-07T03:15:19.669Z",
-      "updatedAt": "2026-11-07T03:15:19.669Z"
-    },
-    "delivery-ui-measure": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "fdc81e59e0d9660f513556b4429f1fa3ae3855e3a591f9fb9cb19cb2ef6cb72c",
-      "installedAt": "2026-11-07T03:15:19.669Z",
-      "updatedAt": "2026-11-07T03:15:19.669Z"
-    },
-    "delivery-write-issue": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "b4083687d7a7845e781ca93a89d6b5dbbd2eadb0b141902794ce3187c3a6c516",
-      "installedAt": "2026-11-07T03:15:19.670Z",
-      "updatedAt": "2026-11-07T03:15:19.670Z"
-    },
-    "find-mockup-repo": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "c8464d6ee6f006ca8734bc7d419289351e3d9ac05c3cd03ea14f5fb85ea9173a",
-      "installedAt": "2026-11-07T03:15:19.670Z",
-      "updatedAt": "2026-11-07T03:15:19.670Z"
-    },
-    "sora-profile": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "42224ac1291ad727f0df73dafe4f070acaac099d7b549ff59382cec937c93ef9",
-      "installedAt": "2026-11-07T03:15:19.671Z",
-      "updatedAt": "2026-11-07T03:15:19.671Z"
-    },
-    "translate-requirement": {
-      "source": "/Users/tiendvd/Documents/SoraTech/skills",
-      "sourceType": "local",
-      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
-      "skillFolderHash": "69062279427c64052df155ba046e655d60801d3f475d7c95a1e7233b61c080f9",
-      "installedAt": "2026-11-07T03:15:19.671Z",
-      "updatedAt": "2026-11-07T03:15:19.671Z"
-    },
-    "archify": {
-      "source": "archify.si",
-      "sourceType": "well-known",
-      "sourceUrl": "https://archify.si/.well-known/agent-skills/archify.54ba0383833e094f3262e543ffb4e3b8426b611e5c0db024a5662b4cd5320577.zip",
-      "skillFolderHash": "",
-      "sourceBaseUrl": "https://archify.si",
-      "wellKnownDigest": "sha256:54ba0383833e094f3262e543ffb4e3b8426b611e5c0db024a5662b4cd5320577",
-      "installedAt": "2026-11-10T08:31:23.089Z",
-      "updatedAt": "2026-11-10T08:31:23.089Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -325,5 +18,294 @@
     "warp",
     "zed",
     "claude-code"
-  ]
+  ],
+  "skills": {
+    "archify": {
+      "installedAt": "2026-11-10T08:31:23.089Z",
+      "skillFolderHash": "",
+      "source": "archify.si",
+      "sourceBaseUrl": "https://archify.si",
+      "sourceType": "well-known",
+      "sourceUrl": "https://archify.si/.well-known/agent-skills/archify.54ba0383833e094f3262e543ffb4e3b8426b611e5c0db024a5662b4cd5320577.zip",
+      "updatedAt": "2026-11-10T08:31:23.089Z",
+      "wellKnownDigest": "sha256:54ba0383833e094f3262e543ffb4e3b8426b611e5c0db024a5662b4cd5320577"
+    },
+    "delivery-backlog": {
+      "installedAt": "2026-11-07T03:15:19.655Z",
+      "skillFolderHash": "fe7a446dd54eaa63a0bfeedb8c7a1a2d9dee001e7aebfb0ea9cd4bfa499a2b6a",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.655Z"
+    },
+    "delivery-board": {
+      "installedAt": "2026-11-07T03:15:19.657Z",
+      "skillFolderHash": "e6923d1bc9f1fcf99284549740ed41dca1244e08047e6ef8e2eadc0b9b2a34e8",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.657Z"
+    },
+    "delivery-dev": {
+      "installedAt": "2026-11-07T03:15:19.657Z",
+      "skillFolderHash": "040ef4762cc9e8e07d705787f109d83354f25af47df7376cf7459a56d886eb09",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.657Z"
+    },
+    "delivery-dev-classify": {
+      "installedAt": "2026-11-07T03:15:19.658Z",
+      "skillFolderHash": "ad03fa654388f7c23c2c3d71d9550ed03a5f56d6be10478299839361f9aa94d4",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.658Z"
+    },
+    "delivery-dev-commit": {
+      "installedAt": "2026-11-07T03:15:19.658Z",
+      "skillFolderHash": "fa0ce3fda756711faabb61063c0ab4cefda583fff3f5933fb687780645ac78f1",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.658Z"
+    },
+    "delivery-dev-context": {
+      "installedAt": "2026-11-07T03:15:19.659Z",
+      "skillFolderHash": "56ea590ee04cc0c8cc8b117fb0c6f81e73ea814ffaafb7d43829b0a88f6c9481",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.659Z"
+    },
+    "delivery-dev-followup": {
+      "installedAt": "2026-11-07T03:15:19.659Z",
+      "skillFolderHash": "1ce7914059192e91f7612669d90a970965f34fdba561cfc3dd2b46ac8a49c0f0",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.659Z"
+    },
+    "delivery-dev-implement": {
+      "installedAt": "2026-11-07T03:15:19.659Z",
+      "skillFolderHash": "25ee1c26ca4e401c571727cc8bf30a9199b11ce5fc2f009ecbf5283b20bc728a",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.659Z"
+    },
+    "delivery-dev-intake": {
+      "installedAt": "2026-11-07T03:15:19.660Z",
+      "skillFolderHash": "59dc574bea9c370553176884961301928695fbfc59927c85c6aab4a6f7a3435d",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.660Z"
+    },
+    "delivery-dev-investigate": {
+      "installedAt": "2026-11-07T03:15:19.660Z",
+      "skillFolderHash": "48ada1ab45de55acded8627ed30962b96156e7c812fa8ed0d72a6c8ad522afff",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.660Z"
+    },
+    "delivery-dev-learn": {
+      "installedAt": "2026-11-07T03:15:19.661Z",
+      "skillFolderHash": "cc3f5387f3ee655f6c5d695d7b125a451b2baa85fa3ddcc7c5ab3318205e455a",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.661Z"
+    },
+    "delivery-dev-open-pr": {
+      "installedAt": "2026-11-07T03:15:19.661Z",
+      "skillFolderHash": "935e6162fe54ba8f515c92497de335677f2186fa097863b5e255cd95d28c2e5a",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.661Z"
+    },
+    "delivery-dev-operate": {
+      "installedAt": "2026-11-07T03:15:19.661Z",
+      "skillFolderHash": "4b93de37fb4a3f515fc2c62a97c17e826425ba78284a2aef28e97e2217210cc4",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.661Z"
+    },
+    "delivery-dev-plan": {
+      "installedAt": "2026-11-07T03:15:19.662Z",
+      "skillFolderHash": "7c8f292995569695cf1f338a00b3bfe8f916c87f538ca3822840228ad9272572",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.662Z"
+    },
+    "delivery-dev-pr": {
+      "installedAt": "2026-11-07T03:15:19.662Z",
+      "skillFolderHash": "f86e7108f19e16dc70c9c68b58a2a284e0f59d2b0bc7e60f8cdb0d85e08fa9b4",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.662Z"
+    },
+    "delivery-dev-review": {
+      "installedAt": "2026-11-07T03:15:19.663Z",
+      "skillFolderHash": "dd26e66eb9756dbbde72f35fee758f53b02b3eaeb27d03dd7c0bfad63801523d",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.663Z"
+    },
+    "delivery-dev-solution": {
+      "installedAt": "2026-11-07T03:15:19.664Z",
+      "skillFolderHash": "c3d2e36ed2b361478a249f30ffaf3b332562b32b5c0a7c201a742e4acd14d370",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.664Z"
+    },
+    "delivery-dev-test": {
+      "installedAt": "2026-11-07T03:15:19.664Z",
+      "skillFolderHash": "2d135a822f058bddf1a74cc64d91468787ae3f06b4334b4871784563085bfb13",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.664Z"
+    },
+    "delivery-dev-understand": {
+      "installedAt": "2026-11-07T03:15:19.664Z",
+      "skillFolderHash": "cf371e3d9e650e3a57571c3fbfbba3047e668397495345ce490969aadc5a23d7",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.664Z"
+    },
+    "delivery-dev-verify": {
+      "installedAt": "2026-11-07T03:15:19.665Z",
+      "skillFolderHash": "c6c74a966c36288160e14be907eac9787ceea7dcac61728fe8b7686c49581cde",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.665Z"
+    },
+    "delivery-pr-review": {
+      "installedAt": "2026-11-07T03:15:19.665Z",
+      "skillFolderHash": "cb327d3ba470d96aaa5c2ebee6d00492a127f1095ba1458a239af8a32c0f0ddb",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.665Z"
+    },
+    "delivery-report": {
+      "installedAt": "2026-11-07T03:15:19.666Z",
+      "skillFolderHash": "9dae7c5c57e4efa6b657d939d85c8246cf03e1c8df889192172c9cb43df96ea3",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.666Z"
+    },
+    "delivery-runbook": {
+      "installedAt": "2026-11-07T03:15:19.666Z",
+      "skillFolderHash": "669b17400384366586c09216604eb16d1e6e8baad87a95ea47598d2ab954f97f",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.666Z"
+    },
+    "delivery-scope-review": {
+      "installedAt": "2026-11-07T03:15:19.667Z",
+      "skillFolderHash": "96845b58c6e4dd8a169d9e6eb158cb38c6619071a77257ef1292989a5950ceec",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.667Z"
+    },
+    "delivery-solution-review": {
+      "installedAt": "2026-11-07T03:15:19.667Z",
+      "skillFolderHash": "a369364a0222530fb3dd22c56a82157583df76c11902fecb8696b6bc5935adb5",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.667Z"
+    },
+    "delivery-spec-sync": {
+      "installedAt": "2026-11-07T03:15:19.668Z",
+      "skillFolderHash": "df2be149232067288ce4847b1d14492ad75e4730c9f877fb3def299123dc7d5e",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.668Z"
+    },
+    "delivery-start": {
+      "installedAt": "2026-11-07T03:15:19.669Z",
+      "skillFolderHash": "3f9635018fc46d067e88294b6c79874af65b02803cb1e810e80ebfada33b266a",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.669Z"
+    },
+    "delivery-ui-measure": {
+      "installedAt": "2026-11-07T03:15:19.669Z",
+      "skillFolderHash": "fdc81e59e0d9660f513556b4429f1fa3ae3855e3a591f9fb9cb19cb2ef6cb72c",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.669Z"
+    },
+    "delivery-write-issue": {
+      "installedAt": "2026-11-07T03:15:19.670Z",
+      "skillFolderHash": "b4083687d7a7845e781ca93a89d6b5dbbd2eadb0b141902794ce3187c3a6c516",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.670Z"
+    },
+    "find-mockup-repo": {
+      "installedAt": "2026-11-07T03:15:19.670Z",
+      "skillFolderHash": "c8464d6ee6f006ca8734bc7d419289351e3d9ac05c3cd03ea14f5fb85ea9173a",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.670Z"
+    },
+    "grill-me": {
+      "installedAt": "2026-10-27T16:09:37.139Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "3df14e2d3a89459bf300614be9247e3ce74798f8",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-27T16:09:37.139Z"
+    },
+    "sora-profile": {
+      "installedAt": "2026-11-07T03:15:19.671Z",
+      "skillFolderHash": "42224ac1291ad727f0df73dafe4f070acaac099d7b549ff59382cec937c93ef9",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.671Z"
+    },
+    "teach": {
+      "installedAt": "2026-10-27T16:09:27.930Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "3fd617b610e59acbb99644de1ef37e394ff53cd1",
+      "skillPath": "skills/productivity/teach/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-10-28T09:44:02.124Z"
+    },
+    "translate-requirement": {
+      "installedAt": "2026-11-07T03:15:19.671Z",
+      "skillFolderHash": "69062279427c64052df155ba046e655d60801d3f475d7c95a1e7233b61c080f9",
+      "source": "/Users/tiendvd/Documents/SoraTech/skills",
+      "sourceType": "local",
+      "sourceUrl": "/Users/tiendvd/Documents/SoraTech/skills",
+      "updatedAt": "2026-11-07T03:15:19.671Z"
+    }
+  },
+  "version": 3
 }
