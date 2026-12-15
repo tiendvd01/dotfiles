@@ -27,3 +27,13 @@ vim.keymap.set({ "n", "v" }, "<leader>cP", function()
 end, { desc = "Copy absolute path:line:col (or line range in V-mode)" })
 
 vim.keymap.set("i", "jk", "<ESC>", { desc = "Thoát chế độ insert bằng jk" })
+
+vim.keymap.set({ "n", "x" }, "<leader>ac", function()
+  require("rex_ai").send("claude")
+end, { desc = "Send location to Claude Code in Rex" })
+
+vim.keymap.set({ "n", "x" }, "<leader>ax", function()
+  require("rex_ai").send("codex")
+end, { desc = "Send location to Codex in Rex" })
+
+require("rex_navigator").setup()

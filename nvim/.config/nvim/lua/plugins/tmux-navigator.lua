@@ -4,6 +4,9 @@
 return {
   {
     "christoomey/vim-tmux-navigator",
+    cond = function()
+      return not require("rex_navigator").in_rex()
+    end,
     cmd = {
       "TmuxNavigateLeft",
       "TmuxNavigateDown",
